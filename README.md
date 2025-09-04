@@ -1,0 +1,2 @@
+# Ish-arizasi-
+Ish arizasi
